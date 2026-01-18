@@ -1,0 +1,5 @@
+---
+- name: Skip replication (disabled in this deployment)
+  debug:
+    msg: "Replication feature is disabled for this lab deployment"
+  when: false  # Never executes

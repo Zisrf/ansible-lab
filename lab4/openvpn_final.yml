@@ -1,0 +1,8 @@
+---
+- hosts: localhost
+  become: yes
+  roles:
+    - doul_sy.openvpn_server
+  vars:
+    openvpn_server_host: "localhost"
+    ovpn_output_path: "./"
